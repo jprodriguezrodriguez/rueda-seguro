@@ -1,16 +1,52 @@
-# rueda_seguro
+# 🚗 Rueda Seguro
 
-A new Flutter project.
+**Rueda Seguro** es una aplicación móvil desarrollada con **Flutter** y **Node.js**, diseñada para fomentar la seguridad vial y el mantenimiento preventivo de los vehículos.  
+Permite a los usuarios verificar el estado de su vehículo mediante un checklist interactivo, reportar accidentes o peligros en la vía y recibir recordatorios automáticos sobre ítems pendientes de revisión.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🌟 Características principales
 
-A few resources to get you started if this is your first Flutter project:
+- ✅ **Checklist interactivo:**  
+  Evalúa el estado de los componentes del vehículo antes de conducir.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 🆘 **Reportes de incidentes:**  
+  Envía reportes con foto, ubicación GPS y descripción de eventos o peligros en carretera.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 🔔 **Recordatorios inteligentes:**  
+  Muestra los ítems marcados como “No” o “Sin revisar” y permite actualizarlos.
+
+- 📍 **Geolocalización integrada:**  
+  Detecta automáticamente la ubicación del reporte para mayor precisión.
+
+- 📸 **Carga de imágenes:**  
+  Soporte para cámara o galería al enviar reportes.
+
+- 🔐 **Autenticación básica:**  
+  Acceso mediante pantalla de inicio de sesión y control de sesión.
+
+---
+
+## 🧩 Arquitectura
+
+- **Frontend:** Flutter (Material Design, Clean Architecture)
+- **Backend:** Node.js + Express + SQLite
+- **Comunicación:** API RESTful
+- **Persistencia local (opcional):** SharedPreferences / SQLite
+
+---
+
+## 🛠️ Estructura del proyecto
+
+```plaintext
+lib/
+├── config.dart                # Configuración global de la app (URL base del backend)
+├── theme/app_theme.dart       # Estilos y paleta de colores
+├── ui/
+│   ├── screens/
+│   │   ├── login_screen.dart
+│   │   ├── checklist_screen.dart
+│   │   ├── report_screen.dart
+│   │   ├── recordatorios_screen.dart
+│   └── widgets/               # Componentes reutilizables
+└── app.dart                   # Configuración principal (rutas, tema, etc.)
