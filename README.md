@@ -1,33 +1,33 @@
-# 🚗 Rueda Seguro
+# Rueda Seguro
 
 **Rueda Seguro** es una aplicación móvil desarrollada con **Flutter** y **Node.js**, diseñada para fomentar la seguridad vial y el mantenimiento preventivo de los vehículos.  
 Permite a los usuarios verificar el estado de su vehículo mediante un checklist interactivo, reportar accidentes o peligros en la vía y recibir recordatorios automáticos sobre ítems pendientes de revisión.
 
 ---
 
-## 🌟 Características principales
+## Características principales
 
-- ✅ **Checklist interactivo:**  
+- **Checklist interactivo:**  
   Evalúa el estado de los componentes del vehículo antes de conducir.
 
-- 🆘 **Reportes de incidentes:**  
+- **Reportes de incidentes:**  
   Envía reportes con foto, ubicación GPS y descripción de eventos o peligros en carretera.
 
-- 🔔 **Recordatorios inteligentes:**  
+- **Recordatorios inteligentes:**  
   Muestra los ítems marcados como “No” o “Sin revisar” y permite actualizarlos.
 
-- 📍 **Geolocalización integrada:**  
+- **Geolocalización integrada:**  
   Detecta automáticamente la ubicación del reporte para mayor precisión.
 
-- 📸 **Carga de imágenes:**  
+- **Carga de imágenes:**  
   Soporte para cámara o galería al enviar reportes.
 
-- 🔐 **Autenticación básica:**  
+- **Autenticación básica:**  
   Acceso mediante pantalla de inicio de sesión y control de sesión.
 
 ---
 
-## 🧩 Arquitectura
+## Arquitectura
 
 - **Frontend:** Flutter (Material Design, Clean Architecture)
 - **Backend:** Node.js + Express + SQLite
@@ -36,7 +36,7 @@ Permite a los usuarios verificar el estado de su vehículo mediante un checklist
 
 ---
 
-## 🛠️ Estructura del proyecto
+## Estructura del proyecto
 
 ```plaintext
 lib/
