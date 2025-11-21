@@ -40,13 +40,13 @@ Permite a los usuarios verificar el estado de su vehículo mediante un checklist
 
 ```plaintext
 lib/
-├── config.dart                # Configuración global de la app (URL base del backend)
-├── theme/app_theme.dart       # Estilos y paleta de colores
+├── config.dart
+├── theme/app_theme.dart
 ├── ui/
 │   ├── screens/
 │   │   ├── login_screen.dart
 │   │   ├── checklist_screen.dart
 │   │   ├── report_screen.dart
 │   │   ├── recordatorios_screen.dart
-│   └── widgets/               # Componentes reutilizables
-└── app.dart                   # Configuración principal (rutas, tema, etc.)
+│   └── widgets/
+└── app.dart
